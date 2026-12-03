@@ -1,20 +1,7 @@
 {
-  "generated": "2026-12-02T01:49:35.117239+00:00",
+  "generated": "2026-12-03T06:45:01.762706+00:00",
   "count": 89,
   "events": [
-    {
-      "uid": "blink-6c73ee1826962f4f@ucsd-grad-calendar",
-      "summary": "Deadline for Graduate students to drop (individual courses) or withdraw (from all course…",
-      "start": "2026-11-30T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "source": "Enrollment (Booking)",
-      "color": "#455a64",
-      "location": "",
-      "url": "https://blink.ucsd.edu/instructors/courses/enrollment/calendars/2026.html",
-      "description": "Deadline for Graduate students to drop (individual courses) or withdraw (from all courses) with \"W\" grade on Transcript\nTerm: Fall 2026",
-      "quarter": "FA26"
-    },
     {
       "uid": "localist-54347137614151-54347144856644@ucsd-grad-calendar",
       "summary": "Global Forum: New Writing Series",
@@ -143,6 +130,19 @@
       "location": "Craft Center",
       "url": "https://calendar.ucsd.edu/event/craft-event-7052",
       "description": "iCOMMUNITY: Spend some time with ISEO and other members of the international community to enjoy creative socializing! We will provide supplies for a craft each month in collaboration with the Craft Center. Families are also welcome to join in the fun.",
+      "quarter": "FA26"
+    },
+    {
+      "uid": "localist-54676850799773-54676850800798@ucsd-grad-calendar",
+      "summary": "Mommy/Daddy and Me",
+      "start": "2026-12-08T15:00:00-08:00",
+      "end": "2026-12-08T16:00:00-08:00",
+      "all_day": false,
+      "source": "ISEO (iEvents)",
+      "color": "#c2185b",
+      "location": "Triton Administrative Services Center",
+      "url": "https://calendar.ucsd.edu/event/mdm-Dec8-2026",
+      "description": "iCOMMUNITY: We are excited to welcome you and your little ones to a nurturing community space. While most families attending have children aged 0-7, families of all ages are invited. We hope this space helps you connect with other parents, as it truly takes a village to help our children thrive.  We will have activities, snacks, and an opportunity to build community!\n\n📍Location: UCSD Triton Administrative Services Building (East Wing) first floor Multipurpose Room (E-1321)\n\n⏰Time: 3:00pm - 4:00pm\n\n💡Visit MDM.ucsd.edu for more information regarding the location, transportation, what to expect,…",
       "quarter": "FA26"
     },
     {
