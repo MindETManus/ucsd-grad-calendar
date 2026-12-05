@@ -5,11 +5,26 @@ METHOD:PUBLISH
 X-WR-CALNAME:UCSD Grad Life Calendar — SU27
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
+SUMMARY:Game Night
+DTSTART:20270728T000000Z
+DTEND:20270728T013000Z
+DTSTAMP:20261205T065952Z
+UID:localist-54693578753919-54693578754944@ucsd-grad-calendar
+CATEGORIES:ISEO (iEvents)
+DESCRIPTION:iCOMMUNITY: Get to know other international scholars\, student
+ s\, and families! Meet new people while playing classic board games. ISEO 
+ will provide the board games and snacks. Feel free to bring friends and fa
+ mily!\n\nSource: ISEO (iEvents)\n\nhttps://calendar.ucsd.edu/event/game-ni
+ ght-6431
+LOCATION:Global Initiatives Multipurpose Room (E-1321)
+URL:https://calendar.ucsd.edu/event/game-night-6431
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Deadline for academic advising offices to submit degree audits to 
  Registrar
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
-DTSTAMP:20261204T203415Z
+DTSTAMP:20261205T065952Z
 UID:blink-77354f17e1e925f0@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for academic advising offices to submit degree audits
@@ -17,5 +32,20 @@ DESCRIPTION:Deadline for academic advising offices to submit degree audits
  //blink.ucsd.edu/instructors/courses/enrollment/calendars/2026.html
 URL:https://blink.ucsd.edu/instructors/courses/enrollment/calendars/2026.h
  tml
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Game Night
+DTSTART:20270818T000000Z
+DTEND:20270818T013000Z
+DTSTAMP:20261205T065952Z
+UID:localist-54693597740567-54693597741592@ucsd-grad-calendar
+CATEGORIES:ISEO (iEvents)
+DESCRIPTION:iCOMMUNITY: Get to know other international scholars\, student
+ s\, and families! Meet new people while playing classic board games. ISEO 
+ will provide the board games and snacks. Feel free to bring friends and fa
+ mily!\n\nSource: ISEO (iEvents)\n\nhttps://calendar.ucsd.edu/event/game-ni
+ ght-591
+LOCATION:Global Initiatives Multipurpose Room (E-1321)
+URL:https://calendar.ucsd.edu/event/game-night-591
 END:VEVENT
 END:VCALENDAR

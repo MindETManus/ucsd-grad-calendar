@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T20:34:15.432409+00:00",
-  "count": 87,
+  "generated": "2026-12-05T06:59:52.606976+00:00",
+  "count": 101,
   "events": [
     {
       "uid": "localist-53984343013240-54251302142768@ucsd-grad-calendar",
@@ -354,6 +354,19 @@
       "quarter": "WI27"
     },
     {
+      "uid": "localist-54694178486128-54694178487153@ucsd-grad-calendar",
+      "summary": "Global Coffee Hour",
+      "start": "2027-01-13T08:00:00-08:00",
+      "end": "2027-01-13T09:30:00-08:00",
+      "all_day": false,
+      "source": "ISEO (iEvents)",
+      "color": "#c2185b",
+      "location": "Triton Administrative Services Building",
+      "url": "https://calendar.ucsd.edu/event/global-coffee-hour-3012",
+      "description": "iCOMMUNITY: Come on over for a cup of coffee and a morning pastry! Global Coffee Hour is meant to bring together both international and domestic students, scholars and families to celebrate our global community at UC San Diego. Join us for fun activities and build connections that expand across the world.",
+      "quarter": "WI27"
+    },
+    {
       "uid": "blink-2421def64c2d53d4@ucsd-grad-calendar",
       "summary": "Registration fee payment deadline",
       "start": "2027-01-15T00:00:00-08:00",
@@ -432,6 +445,19 @@
       "quarter": "WI27"
     },
     {
+      "uid": "localist-54693230389273-54693230389274@ucsd-grad-calendar",
+      "summary": "Game Night",
+      "start": "2027-01-19T17:00:00-08:00",
+      "end": "2027-01-19T18:30:00-08:00",
+      "all_day": false,
+      "source": "ISEO (iEvents)",
+      "color": "#c2185b",
+      "location": "Global Initiatives Multipurpose Room (E-1321)",
+      "url": "https://calendar.ucsd.edu/event/game-night-2525",
+      "description": "iCOMMUNITY: Get to know other international scholars, students, and families! Meet new people while playing classic board games. ISEO will provide the board games and snacks. Feel free to bring friends and family!",
+      "quarter": "WI27"
+    },
+    {
       "uid": "blink-cc49d96a06a430f1@ucsd-grad-calendar",
       "summary": "Deadline to file for Advancement to Candidacy for Master's degrees",
       "start": "2027-01-22T00:00:00-08:00",
@@ -455,6 +481,19 @@
       "location": "",
       "url": "https://blink.ucsd.edu/instructors/courses/enrollment/calendars/2026.html",
       "description": "Deadline for all students to drop (individual courses) or withdraw (from all courses) without \"W\" grade on transcript ( undergraduate and graduate students)\nTerm: Winter 2027",
+      "quarter": "WI27"
+    },
+    {
+      "uid": "localist-54694178486128-54694178491250@ucsd-grad-calendar",
+      "summary": "Global Coffee Hour",
+      "start": "2027-02-10T08:00:00-08:00",
+      "end": "2027-02-10T09:30:00-08:00",
+      "all_day": false,
+      "source": "ISEO (iEvents)",
+      "color": "#c2185b",
+      "location": "Triton Administrative Services Building",
+      "url": "https://calendar.ucsd.edu/event/global-coffee-hour-3012",
+      "description": "iCOMMUNITY: Come on over for a cup of coffee and a morning pastry! Global Coffee Hour is meant to bring together both international and domestic students, scholars and families to celebrate our global community at UC San Diego. Join us for fun activities and build connections that expand across the world.",
       "quarter": "WI27"
     },
     {
@@ -523,6 +562,19 @@
       "quarter": "WI27"
     },
     {
+      "uid": "localist-54693283262867-54693330895171@ucsd-grad-calendar",
+      "summary": "Game Night",
+      "start": "2027-02-16T17:00:00-08:00",
+      "end": "2027-02-16T18:30:00-08:00",
+      "all_day": false,
+      "source": "ISEO (iEvents)",
+      "color": "#c2185b",
+      "location": "Global Initiatives Multipurpose Room (E-1321)",
+      "url": "https://calendar.ucsd.edu/event/copy-of-game-night",
+      "description": "iCOMMUNITY: Get to know other international scholars, students, and families! Meet new people while playing classic board games. ISEO will provide the board games and snacks. Feel free to bring friends and family!",
+      "quarter": "WI27"
+    },
+    {
       "uid": "gcal-34f0392d2298c336@ucsd-grad-calendar",
       "summary": "2027 BENG PhD Recruitment Day",
       "start": "2027-02-19T00:00:00-08:00",
@@ -559,6 +611,32 @@
       "location": "",
       "url": "https://blink.ucsd.edu/instructors/courses/enrollment/calendars/2026.html",
       "description": "Deadline for Graduate students to drop (individual courses) or withdraw (from all courses) with \"W\" grade on Transcript\nTerm: Winter 2027",
+      "quarter": "WI27"
+    },
+    {
+      "uid": "localist-54693346839805-54693346840830@ucsd-grad-calendar",
+      "summary": "Game Night",
+      "start": "2027-03-09T17:00:00-08:00",
+      "end": "2027-03-09T18:30:00-08:00",
+      "all_day": false,
+      "source": "ISEO (iEvents)",
+      "color": "#c2185b",
+      "location": "Global Initiatives Multipurpose Room (E-1321)",
+      "url": "https://calendar.ucsd.edu/event/game-night-526",
+      "description": "iCOMMUNITY: Get to know other international scholars, students, and families! Meet new people while playing classic board games. ISEO will provide the board games and snacks. Feel free to bring friends and family!",
+      "quarter": "WI27"
+    },
+    {
+      "uid": "localist-54694178486128-54694178494323@ucsd-grad-calendar",
+      "summary": "Global Coffee Hour",
+      "start": "2027-03-10T08:00:00-08:00",
+      "end": "2027-03-10T09:30:00-08:00",
+      "all_day": false,
+      "source": "ISEO (iEvents)",
+      "color": "#c2185b",
+      "location": "Triton Administrative Services Building",
+      "url": "https://calendar.ucsd.edu/event/global-coffee-hour-3012",
+      "description": "iCOMMUNITY: Come on over for a cup of coffee and a morning pastry! Global Coffee Hour is meant to bring together both international and domestic students, scholars and families to celebrate our global community at UC San Diego. Join us for fun activities and build connections that expand across the world.",
       "quarter": "WI27"
     },
     {
@@ -861,6 +939,19 @@
       "quarter": "SP27"
     },
     {
+      "uid": "localist-54693481501805-54693481503854@ucsd-grad-calendar",
+      "summary": "Game Night",
+      "start": "2027-04-20T17:00:00-07:00",
+      "end": "2027-04-20T18:30:00-07:00",
+      "all_day": false,
+      "source": "ISEO (iEvents)",
+      "color": "#c2185b",
+      "location": "Global Initiatives Multipurpose Room (E-1321)",
+      "url": "https://calendar.ucsd.edu/event/game-night-8197",
+      "description": "iCOMMUNITY: Get to know other international scholars, students, and families! Meet new people while playing classic board games. ISEO will provide the board games and snacks. Feel free to bring friends and family!",
+      "quarter": "SP27"
+    },
+    {
       "uid": "blink-d7626f4a7eab4dfc@ucsd-grad-calendar",
       "summary": "Deadline for all students to drop (individual courses) or withdraw (from all courses) wi…",
       "start": "2027-04-23T00:00:00-07:00",
@@ -910,6 +1001,19 @@
       "location": "",
       "url": "https://blink.ucsd.edu/instructors/courses/enrollment/calendars/2026.html",
       "description": "Deadline for Undergraduate students to drop (individual courses) or withdraw (from all courses) with \"W\" grade on transcript\nTerm: Spring 2027",
+      "quarter": "SP27"
+    },
+    {
+      "uid": "localist-54693503944462-54693503945487@ucsd-grad-calendar",
+      "summary": "Game Night",
+      "start": "2027-05-18T17:00:00-07:00",
+      "end": "2027-05-18T18:30:00-07:00",
+      "all_day": false,
+      "source": "ISEO (iEvents)",
+      "color": "#c2185b",
+      "location": "Global Initiatives Multipurpose Room (E-1321)",
+      "url": "https://calendar.ucsd.edu/event/game-night-1928",
+      "description": "iCOMMUNITY: Get to know other international scholars, students, and families! Meet new people while playing classic board games. ISEO will provide the board games and snacks. Feel free to bring friends and family!",
       "quarter": "SP27"
     },
     {
@@ -1108,6 +1212,32 @@
       "quarter": "SP27"
     },
     {
+      "uid": "localist-54693540927807-54693540928832@ucsd-grad-calendar",
+      "summary": "Game Night",
+      "start": "2027-06-15T17:00:00-07:00",
+      "end": "2027-06-15T18:30:00-07:00",
+      "all_day": false,
+      "source": "ISEO (iEvents)",
+      "color": "#c2185b",
+      "location": "Global Initiatives Multipurpose Room (E-1321)",
+      "url": "https://calendar.ucsd.edu/event/game-night-9632",
+      "description": "iCOMMUNITY: Get to know other international scholars, students, and families! Meet new people while playing classic board games. ISEO will provide the board games and snacks. Feel free to bring friends and family!",
+      "quarter": "SP27"
+    },
+    {
+      "uid": "localist-54693578753919-54693578754944@ucsd-grad-calendar",
+      "summary": "Game Night",
+      "start": "2027-07-27T17:00:00-07:00",
+      "end": "2027-07-27T18:30:00-07:00",
+      "all_day": false,
+      "source": "ISEO (iEvents)",
+      "color": "#c2185b",
+      "location": "Global Initiatives Multipurpose Room (E-1321)",
+      "url": "https://calendar.ucsd.edu/event/game-night-6431",
+      "description": "iCOMMUNITY: Get to know other international scholars, students, and families! Meet new people while playing classic board games. ISEO will provide the board games and snacks. Feel free to bring friends and family!",
+      "quarter": "SU27"
+    },
+    {
       "uid": "blink-77354f17e1e925f0@ucsd-grad-calendar",
       "summary": "Deadline for academic advising offices to submit degree audits to Registrar",
       "start": "2027-08-13T00:00:00-07:00",
@@ -1121,6 +1251,45 @@
       "quarter": "SU27"
     },
     {
+      "uid": "localist-54693597740567-54693597741592@ucsd-grad-calendar",
+      "summary": "Game Night",
+      "start": "2027-08-17T17:00:00-07:00",
+      "end": "2027-08-17T18:30:00-07:00",
+      "all_day": false,
+      "source": "ISEO (iEvents)",
+      "color": "#c2185b",
+      "location": "Global Initiatives Multipurpose Room (E-1321)",
+      "url": "https://calendar.ucsd.edu/event/game-night-591",
+      "description": "iCOMMUNITY: Get to know other international scholars, students, and families! Meet new people while playing classic board games. ISEO will provide the board games and snacks. Feel free to bring friends and family!",
+      "quarter": "SU27"
+    },
+    {
+      "uid": "localist-54693619399120-54693619400145@ucsd-grad-calendar",
+      "summary": "Game Night",
+      "start": "2027-09-21T17:00:00-07:00",
+      "end": "2027-09-21T18:30:00-07:00",
+      "all_day": false,
+      "source": "ISEO (iEvents)",
+      "color": "#c2185b",
+      "location": "Global Initiatives Multipurpose Room (E-1321)",
+      "url": "https://calendar.ucsd.edu/event/game-night-3328",
+      "description": "iCOMMUNITY: Get to know other international scholars, students, and families! Meet new people while playing classic board games. ISEO will provide the board games and snacks. Feel free to bring friends and family!",
+      "quarter": "FA27"
+    },
+    {
+      "uid": "localist-54693638295417-54693638296442@ucsd-grad-calendar",
+      "summary": "Game Night",
+      "start": "2027-10-19T17:00:00-07:00",
+      "end": "2027-10-19T18:30:00-07:00",
+      "all_day": false,
+      "source": "ISEO (iEvents)",
+      "color": "#c2185b",
+      "location": "Global Initiatives Multipurpose Room (E-1321)",
+      "url": "https://calendar.ucsd.edu/event/game-night-1263",
+      "description": "iCOMMUNITY: Get to know other international scholars, students, and families! Meet new people while playing classic board games. ISEO will provide the board games and snacks. Feel free to bring friends and family!",
+      "quarter": "FA27"
+    },
+    {
       "uid": "blink-5b6c3e307b9ff5fb@ucsd-grad-calendar",
       "summary": "Deadline for academic advising offices to submit degree audits to Registrar",
       "start": "2027-11-19T00:00:00-08:00",
@@ -1131,6 +1300,19 @@
       "location": "",
       "url": "https://blink.ucsd.edu/instructors/courses/enrollment/calendars/2026.html",
       "description": "Deadline for academic advising offices to submit degree audits to Registrar\nTerm: Summer 2027",
+      "quarter": "FA27"
+    },
+    {
+      "uid": "localist-54693656340163-54693656341188@ucsd-grad-calendar",
+      "summary": "Game Night",
+      "start": "2027-11-30T17:00:00-08:00",
+      "end": "2027-11-30T18:30:00-08:00",
+      "all_day": false,
+      "source": "ISEO (iEvents)",
+      "color": "#c2185b",
+      "location": "Global Initiatives Multipurpose Room (E-1321",
+      "url": "https://calendar.ucsd.edu/event/game-night-6652",
+      "description": "iCOMMUNITY: Get to know other international scholars, students, and families! Meet new people while playing classic board games. ISEO will provide the board games and snacks. Feel free to bring friends and family!",
       "quarter": "FA27"
     }
   ]
