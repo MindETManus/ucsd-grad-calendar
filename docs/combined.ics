@@ -5,32 +5,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:UCSD Grad Life Calendar
 X-WR-TIMEZONE:America/Los_Angeles
 BEGIN:VEVENT
-SUMMARY:The Big Questions: Scripture Reading & Dialogue Group
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-DTSTAMP:20261205T065952Z
-UID:localist-53984343013240-54251302142768@ucsd-grad-calendar
-CATEGORIES:ISEO (iEvents)
-DESCRIPTION:The Bible has shaped global history\, art\, ethics\, and liter
- ature more than any other text\, yet most people have never read it for th
- emselves. This is an opportunity to read it for yourself over coffee or te
- a. No preaching\, no assumptions\, and no prior background required\, just
-  open dialogue.\n\nFAQ's \n\nQ: What is Scripture Reading?\n\nA: Time to r
- ead through the bible\n\nQ: Who is invited?\n\nA: All UCSD students (under
- grads & grads) are welcome to join\, no prior background required. Sign up
-  here so we know how much coffee & tea to get and if you need a bible.\n\n
- Q: When & How long is Scripture…\n\nSource: ISEO (iEvents)\n\nhttps://ca
- lendar.ucsd.edu/event/the-big-questions-scripture-reading-dialogue-group
-LOCATION:Starbucks @ Price Center
-URL:https://calendar.ucsd.edu/event/the-big-questions-scripture-reading-di
- alogue-group
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Billing statement available on TritonPay. (eBill available continu
  ing students)
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-f068c30ba813f992@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Billing statement available on TritonPay. (eBill available con
@@ -43,7 +22,7 @@ BEGIN:VEVENT
 SUMMARY:Deadline for Graduate students to change units
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-705dad595f63852c@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for Graduate students to change units\nTerm: Fall 202
@@ -56,7 +35,7 @@ BEGIN:VEVENT
 SUMMARY:Last day of classes before finals
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-6c0b19b0ff040418@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Last day of classes before finals\nTerm: Fall 2026\n\nSource: 
@@ -69,7 +48,7 @@ BEGIN:VEVENT
 SUMMARY:BENG 281 | Seminar in Bioengineering | Mia Huang\, Ph.D.
 DTSTART:20261204T220000Z
 DTEND:20261204T230000Z
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:gcal-7a952e3bc17c6efb@ucsd-grad-calendar
 CATEGORIES:Bioengineering
 DESCRIPTION:<b><a href="https://be.ucsd.edu/seminar/2026/mapping-glycan-pr
@@ -83,7 +62,7 @@ BEGIN:VEVENT
 SUMMARY:Final Exams Begin
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:gcal-6cd91170b26c0ef6@ucsd-grad-calendar
 CATEGORIES:Bioengineering
 DESCRIPTION:Source: Bioengineering
@@ -92,7 +71,7 @@ BEGIN:VEVENT
 SUMMARY:Finals week
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-8c35fdcf729c979b@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Finals week\nTerm: Fall 2026\n\nSource: Enrollment (Booking)\n
@@ -105,7 +84,7 @@ BEGIN:VEVENT
 SUMMARY:Craft Event
 DTSTART:20261205T183000Z
 DTEND:20261205T200000Z
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:localist-53470750658034-53470750662134@ucsd-grad-calendar
 CATEGORIES:ISEO (iEvents)
 DESCRIPTION:iCOMMUNITY: Spend some time with ISEO and other members of the
@@ -120,7 +99,7 @@ BEGIN:VEVENT
 SUMMARY:Mommy/Daddy and Me
 DTSTART:20261208T230000Z
 DTEND:20261209T000000Z
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:localist-54676850799773-54676850800798@ucsd-grad-calendar
 CATEGORIES:ISEO (iEvents)
 DESCRIPTION:iCOMMUNITY: We are excited to welcome you and your little ones
@@ -140,7 +119,7 @@ BEGIN:VEVENT
 SUMMARY:Global Coffee Hour
 DTSTART:20261209T160000Z
 DTEND:20261209T173000Z
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:localist-53444457733271-53444457734297@ucsd-grad-calendar
 CATEGORIES:ISEO (iEvents)
 DESCRIPTION:iCOMMUNITY: Come on over for a cup of coffee and a morning pas
@@ -157,7 +136,7 @@ BEGIN:VEVENT
 SUMMARY:The Big Questions: Scripture Reading & Dialogue Group
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:localist-53984343013240-54251302143793@ucsd-grad-calendar
 CATEGORIES:ISEO (iEvents)
 DESCRIPTION:The Bible has shaped global history\, art\, ethics\, and liter
@@ -178,7 +157,7 @@ BEGIN:VEVENT
 SUMMARY:The Big Questions: Scripture Reading & Dialogue Group
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:localist-53984343013240-54251302144818@ucsd-grad-calendar
 CATEGORIES:ISEO (iEvents)
 DESCRIPTION:The Bible has shaped global history\, art\, ethics\, and liter
@@ -200,7 +179,7 @@ SUMMARY:Deadline for students not attending (who are receiving financial a
  id\, full-fee waivers o…
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-5a49d4dcfa537e9e@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for students not attending (who are receiving financi
@@ -216,7 +195,7 @@ SUMMARY:Deadline for graduate programs to submit final degree forms to the
   Division of Graduate…
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-476897e97c90a4b1@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for graduate programs to submit final degree forms to
@@ -230,7 +209,7 @@ BEGIN:VEVENT
 SUMMARY:Final Exams End
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:gcal-234b3564dfdedeb9@ucsd-grad-calendar
 CATEGORIES:Bioengineering
 DESCRIPTION:Source: Bioengineering
@@ -239,7 +218,7 @@ BEGIN:VEVENT
 SUMMARY:Finals week
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-fc97b91314788e77@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Finals week\nTerm: Fall 2026\n\nSource: Enrollment (Booking)\n
@@ -253,7 +232,7 @@ SUMMARY:Deadline to file for "Removal of Grade Incomplete" from previous q
  uarter
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-792f0deb1e7993bd@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline to file for "Removal of Grade Incomplete" from previo
@@ -267,7 +246,7 @@ SUMMARY:Quarter ends Undergraduate and graduate diplomas for this term wil
  l be issued with this…
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-22698ae674ea8c61@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Quarter ends Undergraduate and graduate diplomas for this term
@@ -281,7 +260,7 @@ BEGIN:VEVENT
 SUMMARY:Deadline for mandatory health insurance waiver - all students
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-a3efa77409f11270@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for mandatory health insurance waiver - all students
@@ -294,7 +273,7 @@ BEGIN:VEVENT
 SUMMARY:Deadline to file for a Request to receive a grade of "Incomplete"
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-8eaee76e13fd4006@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline to file for a Request to receive a grade of "Incomple
@@ -308,7 +287,7 @@ SUMMARY:Late health insurance fee waiver deadline (no waivers will be acce
  pted beyond this date)
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-4321e67c2bc9c4b9@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Late health insurance fee waiver deadline (no waivers will be 
@@ -322,7 +301,7 @@ BEGIN:VEVENT
 SUMMARY:Winter Break
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:gcal-047bc192a61ad9d0@ucsd-grad-calendar
 CATEGORIES:Bioengineering
 DESCRIPTION:Source: Bioengineering
@@ -331,7 +310,7 @@ BEGIN:VEVENT
 SUMMARY:New Year's Holiday
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:gcal-90c51b5987208bea@ucsd-grad-calendar
 CATEGORIES:Bioengineering
 DESCRIPTION:Source: Bioengineering
@@ -340,7 +319,7 @@ BEGIN:VEVENT
 SUMMARY:Instruction Begins | Winter Quarter
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:gcal-d1f67d039c6e3394@ucsd-grad-calendar
 CATEGORIES:Bioengineering
 DESCRIPTION:Source: Bioengineering
@@ -349,7 +328,7 @@ BEGIN:VEVENT
 SUMMARY:Quarter begins
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-28c65a79afca2549@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Quarter begins\nTerm: Winter 2027\n\nSource: Enrollment (Booki
@@ -362,7 +341,7 @@ BEGIN:VEVENT
 SUMMARY:First day of classes
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-0b42653a28692f61@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:First day of classes\nTerm: Winter 2027\n\nSource: Enrollment 
@@ -375,7 +354,7 @@ BEGIN:VEVENT
 SUMMARY:Mommy/Daddy and Me
 DTSTART:20270105T230000Z
 DTEND:20270106T000000Z
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:localist-54568288474179-54568288475204@ucsd-grad-calendar
 CATEGORIES:ISEO (iEvents)
 DESCRIPTION:iCOMMUNITY: We are excited to welcome you and your little ones
@@ -395,7 +374,7 @@ BEGIN:VEVENT
 SUMMARY:Global Coffee Hour
 DTSTART:20270113T160000Z
 DTEND:20270113T173000Z
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:localist-54694178486128-54694178487153@ucsd-grad-calendar
 CATEGORIES:ISEO (iEvents)
 DESCRIPTION:iCOMMUNITY: Come on over for a cup of coffee and a morning pas
@@ -411,7 +390,7 @@ BEGIN:VEVENT
 SUMMARY:Registration fee payment deadline
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-2421def64c2d53d4@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Registration fee payment deadline\nTerm: Winter 2027\n\nSource
@@ -424,7 +403,7 @@ BEGIN:VEVENT
 SUMMARY:Automatic wait lists officially end
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-bdcddfdb11e49fd1@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Automatic wait lists officially end\nTerm: Winter 2027\n\nSour
@@ -438,7 +417,7 @@ SUMMARY:Deadline for all students to add or re-booking in classes if cance
  led for non-payment vi…
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-518161d493722463@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for all students to add or re-booking in classes if c
@@ -454,7 +433,7 @@ BEGIN:VEVENT
 SUMMARY:Deadline for undergraduate students to apply for part-time status
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-0789c1dcc38913c5@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for undergraduate students to apply for part-time sta
@@ -468,7 +447,7 @@ SUMMARY:Deadline for Graduate students to file for leave of absence\, in a
  bsentia or to apply for…
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-ab8ce57577c39d49@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for Graduate students to file for leave of absence\, 
@@ -482,7 +461,7 @@ BEGIN:VEVENT
 SUMMARY:Martin Luther King\, Jr. Holiday
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:gcal-6026e11419f7b3bf@ucsd-grad-calendar
 CATEGORIES:Bioengineering
 DESCRIPTION:Source: Bioengineering
@@ -491,7 +470,7 @@ BEGIN:VEVENT
 SUMMARY:Game Night
 DTSTART:20270120T010000Z
 DTEND:20270120T023000Z
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:localist-54693230389273-54693230389274@ucsd-grad-calendar
 CATEGORIES:ISEO (iEvents)
 DESCRIPTION:iCOMMUNITY: Get to know other international scholars\, student
@@ -506,7 +485,7 @@ BEGIN:VEVENT
 SUMMARY:Deadline to file for Advancement to Candidacy for Master's degrees
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-cc49d96a06a430f1@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline to file for Advancement to Candidacy for Master's deg
@@ -520,7 +499,7 @@ SUMMARY:Deadline for all students to drop (individual courses) or withdraw
   (from all courses) wi…
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-81a72fea61d03c55@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for all students to drop (individual courses) or with
@@ -535,7 +514,7 @@ BEGIN:VEVENT
 SUMMARY:Global Coffee Hour
 DTSTART:20270210T160000Z
 DTEND:20270210T173000Z
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:localist-54694178486128-54694178491250@ucsd-grad-calendar
 CATEGORIES:ISEO (iEvents)
 DESCRIPTION:iCOMMUNITY: Come on over for a cup of coffee and a morning pas
@@ -551,7 +530,7 @@ BEGIN:VEVENT
 SUMMARY:WI27 Graduate & Professional Student Hours
 DTSTART:20270210T190000Z
 DTEND:20270210T201500Z
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:localist-53321469164508-53321489993184@ucsd-grad-calendar
 CATEGORIES:GEPA (Grad Ed & Postdoc)
 DESCRIPTION:This is the Winter 2027 session that offers graduate and profe
@@ -567,7 +546,7 @@ BEGIN:VEVENT
 SUMMARY:Deadline for Undergraduate students to change units
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-994d41b590de71d5@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for Undergraduate students to change units\nTerm: Win
@@ -581,7 +560,7 @@ SUMMARY:Deadline for all students to change grading option ( undergraduate
   and graduate students)
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-4ca5cffac1c90eb6@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for all students to change grading option ( undergrad
@@ -596,7 +575,7 @@ SUMMARY:Deadline for Undergraduate students to drop (individual courses) o
  r withdraw (from all c…
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-5d300c7af60dd8ab@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for Undergraduate students to drop (individual course
@@ -610,7 +589,7 @@ BEGIN:VEVENT
 SUMMARY:Presidents' Day Holiday
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:gcal-8a163e35db623935@ucsd-grad-calendar
 CATEGORIES:Bioengineering
 DESCRIPTION:Source: Bioengineering
@@ -619,7 +598,7 @@ BEGIN:VEVENT
 SUMMARY:Game Night
 DTSTART:20270217T010000Z
 DTEND:20270217T023000Z
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:localist-54693283262867-54693330895171@ucsd-grad-calendar
 CATEGORIES:ISEO (iEvents)
 DESCRIPTION:iCOMMUNITY: Get to know other international scholars\, student
@@ -634,7 +613,7 @@ BEGIN:VEVENT
 SUMMARY:2027 BENG PhD Recruitment Day
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:gcal-34f0392d2298c336@ucsd-grad-calendar
 CATEGORIES:Bioengineering
 DESCRIPTION:<p dir="ltr">Dear Bioengineering Faculty and Faculty Affiliate
@@ -652,7 +631,7 @@ SUMMARY:Billing statement available on TritonPay. (eBill available continu
  ing students)
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-30823de4a6c0421c@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Billing statement available on TritonPay. (eBill available con
@@ -666,7 +645,7 @@ SUMMARY:Deadline for Graduate students to drop (individual courses) or wit
  hdraw (from all course…
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-c5c4c5f7932f551a@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for Graduate students to drop (individual courses) or
@@ -680,7 +659,7 @@ BEGIN:VEVENT
 SUMMARY:Game Night
 DTSTART:20270310T010000Z
 DTEND:20270310T023000Z
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:localist-54693346839805-54693346840830@ucsd-grad-calendar
 CATEGORIES:ISEO (iEvents)
 DESCRIPTION:iCOMMUNITY: Get to know other international scholars\, student
@@ -695,7 +674,7 @@ BEGIN:VEVENT
 SUMMARY:Global Coffee Hour
 DTSTART:20270310T160000Z
 DTEND:20270310T173000Z
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:localist-54694178486128-54694178494323@ucsd-grad-calendar
 CATEGORIES:ISEO (iEvents)
 DESCRIPTION:iCOMMUNITY: Come on over for a cup of coffee and a morning pas
@@ -711,7 +690,7 @@ BEGIN:VEVENT
 SUMMARY:Instruction Ends | Winter Quarter
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:gcal-e34ad78f59147598@ucsd-grad-calendar
 CATEGORIES:Bioengineering
 DESCRIPTION:Source: Bioengineering
@@ -720,7 +699,7 @@ BEGIN:VEVENT
 SUMMARY:Deadline for Graduate students to change units
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-362df2cbfc6499e8@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for Graduate students to change units\nTerm: Winter 2
@@ -733,7 +712,7 @@ BEGIN:VEVENT
 SUMMARY:Last day of classes before finals
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-130402c3ee0bd2ae@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Last day of classes before finals\nTerm: Winter 2027\n\nSource
@@ -746,7 +725,7 @@ BEGIN:VEVENT
 SUMMARY:Final Exams Begin
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:gcal-31546f2ce387a1c5@ucsd-grad-calendar
 CATEGORIES:Bioengineering
 DESCRIPTION:Source: Bioengineering
@@ -755,7 +734,7 @@ BEGIN:VEVENT
 SUMMARY:Finals week
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-09588508e004799e@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Finals week\nTerm: Winter 2027\n\nSource: Enrollment (Booking)
@@ -768,7 +747,7 @@ BEGIN:VEVENT
 SUMMARY:Deadline for mandatory health insurance waiver - all students
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-4f873a8e01149b83@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for mandatory health insurance waiver - all students
@@ -782,7 +761,7 @@ SUMMARY:Deadline for students not attending (who are receiving financial a
  id\, full-fee waivers o…
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-2de62bb0967e9e49@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for students not attending (who are receiving financi
@@ -798,7 +777,7 @@ SUMMARY:Deadline for graduate programs to submit final degree forms to the
   Division of Graduate…
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-759a67e5e372a743@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for graduate programs to submit final degree forms to
@@ -812,7 +791,7 @@ BEGIN:VEVENT
 SUMMARY:Final Exams End
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:gcal-8eee9433a16cdf36@ucsd-grad-calendar
 CATEGORIES:Bioengineering
 DESCRIPTION:Source: Bioengineering
@@ -822,7 +801,7 @@ SUMMARY:Late health insurance fee waiver deadline (no waivers will be acce
  pted beyond this date)
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-0c9fc29d3e229dad@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Late health insurance fee waiver deadline (no waivers will be 
@@ -836,7 +815,7 @@ BEGIN:VEVENT
 SUMMARY:Finals week
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-766bda2b7767b189@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Finals week\nTerm: Winter 2027\n\nSource: Enrollment (Booking)
@@ -850,7 +829,7 @@ SUMMARY:Deadline to file for "Removal of Grade Incomplete" from previous q
  uarter
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-586713e6c2deae50@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline to file for "Removal of Grade Incomplete" from previo
@@ -864,7 +843,7 @@ SUMMARY:Quarter ends Undergraduate and graduate diplomas for this term wil
  l be issued with this…
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-c0b960523d44403e@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Quarter ends Undergraduate and graduate diplomas for this term
@@ -878,7 +857,7 @@ BEGIN:VEVENT
 SUMMARY:Deadline to file for a Request to receive a grade of "Incomplete"
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-d097ca0f16c3aa9c@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline to file for a Request to receive a grade of "Incomple
@@ -891,7 +870,7 @@ BEGIN:VEVENT
 SUMMARY:Quarter begins
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-a741ed0f92482621@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Quarter begins\nTerm: Spring 2027\n\nSource: Enrollment (Booki
@@ -904,7 +883,7 @@ BEGIN:VEVENT
 SUMMARY:Farmworkers Day Holiday
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:gcal-614d43d503ad2bc6@ucsd-grad-calendar
 CATEGORIES:Bioengineering
 DESCRIPTION:Source: Bioengineering
@@ -913,7 +892,7 @@ BEGIN:VEVENT
 SUMMARY:Instruction Begins | Spring Quarter
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:gcal-9fca7c7fc129bcfc@ucsd-grad-calendar
 CATEGORIES:Bioengineering
 DESCRIPTION:Source: Bioengineering
@@ -922,7 +901,7 @@ BEGIN:VEVENT
 SUMMARY:First day of classes
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-ac6d8bf65aa87516@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:First day of classes\nTerm: Spring 2027\n\nSource: Enrollment 
@@ -936,7 +915,7 @@ SUMMARY:Deadline for all students to add or re-booking in classes if cance
  led for non-payment vi…
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-f8807561d3eda5b8@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for all students to add or re-booking in classes if c
@@ -952,7 +931,7 @@ BEGIN:VEVENT
 SUMMARY:Deadline for undergraduate students to apply for part-time status
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-e7c97ada5d394b2a@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for undergraduate students to apply for part-time sta
@@ -966,7 +945,7 @@ SUMMARY:Deadline for Graduate students to file for leave of absence\, in a
  bsentia or to apply for…
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-81811bb1fea0a759@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for Graduate students to file for leave of absence\, 
@@ -980,7 +959,7 @@ BEGIN:VEVENT
 SUMMARY:Deadline to file for Advancement to Candidacy for Master's degrees
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-94a9907af6632f55@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline to file for Advancement to Candidacy for Master's deg
@@ -993,7 +972,7 @@ BEGIN:VEVENT
 SUMMARY:SP27 Graduate & Professional Student Hours
 DTSTART:20270420T150000Z
 DTEND:20270420T161500Z
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:localist-53321508576157-53321516114175@ucsd-grad-calendar
 CATEGORIES:GEPA (Grad Ed & Postdoc)
 DESCRIPTION:This is the Spring 2027 session that offers graduate and profe
@@ -1009,7 +988,7 @@ BEGIN:VEVENT
 SUMMARY:Game Night
 DTSTART:20270421T000000Z
 DTEND:20270421T013000Z
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:localist-54693481501805-54693481503854@ucsd-grad-calendar
 CATEGORIES:ISEO (iEvents)
 DESCRIPTION:iCOMMUNITY: Get to know other international scholars\, student
@@ -1025,7 +1004,7 @@ SUMMARY:Deadline for all students to drop (individual courses) or withdraw
   (from all courses) wi…
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-d7626f4a7eab4dfc@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for all students to drop (individual courses) or with
@@ -1040,7 +1019,7 @@ BEGIN:VEVENT
 SUMMARY:Deadline for Undergraduate students to change units
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-648de04eae41eccb@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for Undergraduate students to change units\nTerm: Spr
@@ -1054,7 +1033,7 @@ SUMMARY:Deadline for all students to change grading option ( undergraduate
   and graduate students)
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-160076fba755b8e1@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for all students to change grading option ( undergrad
@@ -1069,7 +1048,7 @@ SUMMARY:Deadline for Undergraduate students to drop (individual courses) o
  r withdraw (from all c…
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-fd7ba924502d4f4f@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for Undergraduate students to drop (individual course
@@ -1083,7 +1062,7 @@ BEGIN:VEVENT
 SUMMARY:Game Night
 DTSTART:20270519T000000Z
 DTEND:20270519T013000Z
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:localist-54693503944462-54693503945487@ucsd-grad-calendar
 CATEGORIES:ISEO (iEvents)
 DESCRIPTION:iCOMMUNITY: Get to know other international scholars\, student
@@ -1099,7 +1078,7 @@ SUMMARY:Deadline for academic advising offices to submit degree audits to
  Registrar
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-acb5672802388836@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for academic advising offices to submit degree audits
@@ -1113,7 +1092,7 @@ SUMMARY:Deadline for Graduate students to drop (individual courses) or wit
  hdraw (from all course…
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-c20933ef22a53231@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for Graduate students to drop (individual courses) or
@@ -1127,7 +1106,7 @@ BEGIN:VEVENT
 SUMMARY:Memorial Day Observance
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:gcal-5d226d1b11133a3c@ucsd-grad-calendar
 CATEGORIES:Bioengineering
 DESCRIPTION:Source: Bioengineering
@@ -1136,7 +1115,7 @@ BEGIN:VEVENT
 SUMMARY:Instruction Ends
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:gcal-14783150f63d80c0@ucsd-grad-calendar
 CATEGORIES:Bioengineering
 DESCRIPTION:Source: Bioengineering
@@ -1145,7 +1124,7 @@ BEGIN:VEVENT
 SUMMARY:Deadline for Graduate students to change units
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-57b1647fcc20eca5@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for Graduate students to change units\nTerm: Spring 2
@@ -1158,7 +1137,7 @@ BEGIN:VEVENT
 SUMMARY:Last day of classes before finals
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-78b1b3db5a9d5eaa@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Last day of classes before finals\nTerm: Spring 2027\n\nSource
@@ -1171,7 +1150,7 @@ BEGIN:VEVENT
 SUMMARY:Final Exams Begin
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:gcal-9734a86fe1b85775@ucsd-grad-calendar
 CATEGORIES:Bioengineering
 DESCRIPTION:Source: Bioengineering
@@ -1180,7 +1159,7 @@ BEGIN:VEVENT
 SUMMARY:Finals week
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-78272ced26aa5b59@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Finals week\nTerm: Spring 2027\n\nSource: Enrollment (Booking)
@@ -1193,7 +1172,7 @@ BEGIN:VEVENT
 SUMMARY:Final Exams End
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:gcal-0b7cb4f163d5de14@ucsd-grad-calendar
 CATEGORIES:Bioengineering
 DESCRIPTION:Source: Bioengineering
@@ -1202,7 +1181,7 @@ BEGIN:VEVENT
 SUMMARY:Finals week
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-256fe7646e464aed@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Finals week\nTerm: Spring 2027\n\nSource: Enrollment (Booking)
@@ -1216,7 +1195,7 @@ SUMMARY:Deadline to file for "Removal of Grade Incomplete" from previous q
  uarter
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-00506e99dc0df4ff@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline to file for "Removal of Grade Incomplete" from previo
@@ -1230,7 +1209,7 @@ SUMMARY:Deadline for graduate programs to submit final degree forms to the
   Division of Graduate…
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-ffbc776eb1faafe3@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for graduate programs to submit final degree forms to
@@ -1245,7 +1224,7 @@ SUMMARY:Quarter ends Undergraduate and graduate diplomas for this term wil
  l be issued with this…
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-041eaf6e72559cdc@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Quarter ends Undergraduate and graduate diplomas for this term
@@ -1259,7 +1238,7 @@ BEGIN:VEVENT
 SUMMARY:Commencement Programs
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270614
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:gcal-0d7e9024298f8d50@ucsd-grad-calendar
 CATEGORIES:Bioengineering
 DESCRIPTION:Source: Bioengineering
@@ -1268,7 +1247,7 @@ BEGIN:VEVENT
 SUMMARY:Deadline to file for a Request to receive a grade of "Incomplete"
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-c5b28885527c7c7c@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline to file for a Request to receive a grade of "Incomple
@@ -1281,7 +1260,7 @@ BEGIN:VEVENT
 SUMMARY:Game Night
 DTSTART:20270616T000000Z
 DTEND:20270616T013000Z
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:localist-54693540927807-54693540928832@ucsd-grad-calendar
 CATEGORIES:ISEO (iEvents)
 DESCRIPTION:iCOMMUNITY: Get to know other international scholars\, student
@@ -1296,7 +1275,7 @@ BEGIN:VEVENT
 SUMMARY:Game Night
 DTSTART:20270728T000000Z
 DTEND:20270728T013000Z
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:localist-54693578753919-54693578754944@ucsd-grad-calendar
 CATEGORIES:ISEO (iEvents)
 DESCRIPTION:iCOMMUNITY: Get to know other international scholars\, student
@@ -1312,7 +1291,7 @@ SUMMARY:Deadline for academic advising offices to submit degree audits to
  Registrar
 DTSTART;VALUE=DATE:20270813
 DTEND;VALUE=DATE:20270814
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-77354f17e1e925f0@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for academic advising offices to submit degree audits
@@ -1325,7 +1304,7 @@ BEGIN:VEVENT
 SUMMARY:Game Night
 DTSTART:20270818T000000Z
 DTEND:20270818T013000Z
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:localist-54693597740567-54693597741592@ucsd-grad-calendar
 CATEGORIES:ISEO (iEvents)
 DESCRIPTION:iCOMMUNITY: Get to know other international scholars\, student
@@ -1340,7 +1319,7 @@ BEGIN:VEVENT
 SUMMARY:Game Night
 DTSTART:20270922T000000Z
 DTEND:20270922T013000Z
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:localist-54693619399120-54693619400145@ucsd-grad-calendar
 CATEGORIES:ISEO (iEvents)
 DESCRIPTION:iCOMMUNITY: Get to know other international scholars\, student
@@ -1355,7 +1334,7 @@ BEGIN:VEVENT
 SUMMARY:Game Night
 DTSTART:20271020T000000Z
 DTEND:20271020T013000Z
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:localist-54693638295417-54693638296442@ucsd-grad-calendar
 CATEGORIES:ISEO (iEvents)
 DESCRIPTION:iCOMMUNITY: Get to know other international scholars\, student
@@ -1371,7 +1350,7 @@ SUMMARY:Deadline for academic advising offices to submit degree audits to
  Registrar
 DTSTART;VALUE=DATE:20271119
 DTEND;VALUE=DATE:20271120
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:blink-5b6c3e307b9ff5fb@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Deadline for academic advising offices to submit degree audits
@@ -1384,7 +1363,7 @@ BEGIN:VEVENT
 SUMMARY:Game Night
 DTSTART:20271201T010000Z
 DTEND:20271201T023000Z
-DTSTAMP:20261205T065952Z
+DTSTAMP:20261205T201038Z
 UID:localist-54693656340163-54693656341188@ucsd-grad-calendar
 CATEGORIES:ISEO (iEvents)
 DESCRIPTION:iCOMMUNITY: Get to know other international scholars\, student
