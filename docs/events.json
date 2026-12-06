@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T20:10:38.414112+00:00",
-  "count": 100,
+  "generated": "2026-12-06T06:50:53.474327+00:00",
+  "count": 99,
   "events": [
     {
       "uid": "blink-f068c30ba813f992@ucsd-grad-calendar",
@@ -39,19 +39,6 @@
       "location": "",
       "url": "https://blink.ucsd.edu/instructors/courses/enrollment/calendars/2026.html",
       "description": "Last day of classes before finals\nTerm: Fall 2026",
-      "quarter": "FA26"
-    },
-    {
-      "uid": "gcal-7a952e3bc17c6efb@ucsd-grad-calendar",
-      "summary": "BENG 281 | Seminar in Bioengineering | Mia Huang, Ph.D.",
-      "start": "2026-12-04T14:00:00-08:00",
-      "end": "2026-12-04T15:00:00-08:00",
-      "all_day": false,
-      "source": "Bioengineering",
-      "color": "#1b3a6b",
-      "location": "Powell-Focht Bioengineering Hall, 3223 Voigt Dr, La Jolla, CA 92093, USA",
-      "url": "",
-      "description": "<b><a href=\"https://be.ucsd.edu/seminar/2026/mapping-glycan-protein-interactions-cells\">Mapping glycan-protein interactions in cells</a></b><br><b>Mia Huang, Ph.D.</b><br><i>Professor<br>Department of Chemistry<br>Scripps Research</i>",
       "quarter": "FA26"
     },
     {
