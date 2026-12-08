@@ -1,20 +1,7 @@
 {
-  "generated": "2026-12-07T07:22:57.324112+00:00",
+  "generated": "2026-12-08T01:40:50.203739+00:00",
   "count": 94,
   "events": [
-    {
-      "uid": "blink-8c35fdcf729c979b@ucsd-grad-calendar",
-      "summary": "Finals week",
-      "start": "2026-12-05T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "source": "Enrollment (Booking)",
-      "color": "#455a64",
-      "location": "",
-      "url": "https://blink.ucsd.edu/instructors/courses/enrollment/calendars/2026.html",
-      "description": "Finals week\nTerm: Fall 2026",
-      "quarter": "FA26"
-    },
     {
       "uid": "localist-54676850799773-54676850800798@ucsd-grad-calendar",
       "summary": "Mommy/Daddy and Me",
@@ -273,6 +260,19 @@
       "location": "Triton Administrative Services Building",
       "url": "https://calendar.ucsd.edu/event/global-coffee-hour-3012",
       "description": "iCOMMUNITY: Come on over for a cup of coffee and a morning pastry! Global Coffee Hour is meant to bring together both international and domestic students, scholars and families to celebrate our global community at UC San Diego. Join us for fun activities and build connections that expand across the world.",
+      "quarter": "WI27"
+    },
+    {
+      "uid": "localist-54719446466942-54719446467967@ucsd-grad-calendar",
+      "summary": "Global Forum: Dragon Ball - Piccolo is (not) Black; What’s a Mexican Flag Mean?",
+      "start": "2027-01-13T17:00:00-08:00",
+      "end": "2027-01-13T19:00:00-08:00",
+      "all_day": false,
+      "source": "ISEO (iEvents)",
+      "color": "#c2185b",
+      "location": "Great Hall",
+      "url": "https://calendar.ucsd.edu/event/global-forum-dragon-ball",
+      "description": "Join us on Wednesday, January 13th from 5:00PM-7:00PM in the Great Hall for a conversation surrounding Dragon Ball Z, race, ICE protests, and what 3 flags mean to cops, viewers, and protestors. \n\nSpeaker Information:\n\nDexter Thomas is an Emmy-winning journalist and documentary filmmaker whose work has appeared HBO, VICE, and Showtime. A three-time Emmy recipient and Pulitzer contributor at the Los Angles Times, he has covered topics ranging from the ICE raids to Japanese hip hop. He holds a PhD in East Asian Studies from Cornell University, where he wrote a dissertation on Japanese hip-hop.",
       "quarter": "WI27"
     },
     {
