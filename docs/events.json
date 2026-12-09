@@ -1,20 +1,7 @@
 {
-  "generated": "2026-12-09T03:34:11.668945+00:00",
+  "generated": "2026-12-09T20:21:14.582192+00:00",
   "count": 94,
   "events": [
-    {
-      "uid": "localist-54676850799773-54676850800798@ucsd-grad-calendar",
-      "summary": "Mommy/Daddy and Me",
-      "start": "2026-12-08T15:00:00-08:00",
-      "end": "2026-12-08T16:00:00-08:00",
-      "all_day": false,
-      "source": "ISEO (iEvents)",
-      "color": "#c2185b",
-      "location": "Triton Administrative Services Center",
-      "url": "https://calendar.ucsd.edu/event/mdm-Dec8-2026",
-      "description": "iCOMMUNITY: We are excited to welcome you and your little ones to a nurturing community space. While most families attending have children aged 0-7, families of all ages are invited. We hope this space helps you connect with other parents, as it truly takes a village to help our children thrive.  We will have activities, snacks, and an opportunity to build community!\n\n📍Location: UCSD Triton Administrative Services Building (East Wing) first floor Multipurpose Room (E-1321)\n\n⏰Time: 3:00pm - 4:00pm\n\n💡Visit MDM.ucsd.edu for more information regarding the location, transportation, what to expect,…",
-      "quarter": "FA26"
-    },
     {
       "uid": "localist-53444457733271-53444457734297@ucsd-grad-calendar",
       "summary": "Global Coffee Hour",
@@ -78,6 +65,19 @@
       "location": "",
       "url": "https://blink.ucsd.edu/instructors/courses/enrollment/calendars/2026.html",
       "description": "Deadline for graduate programs to submit final degree forms to the Division of Graduate Education & Postdoctoral Affairs (GEPA)\nTerm: Fall 2026",
+      "quarter": "FA26"
+    },
+    {
+      "uid": "localist-54736744022107-54736744022108@ucsd-grad-calendar",
+      "summary": "F-1 Students: Understanding CPT for Winter 2027 and Beyond",
+      "start": "2026-12-11T12:00:00-08:00",
+      "end": "2026-12-11T13:00:00-08:00",
+      "all_day": false,
+      "source": "ISEO (iEvents)",
+      "color": "#c2185b",
+      "location": "",
+      "url": "https://calendar.ucsd.edu/event/f-1-students-understanding-cpt-for-winter-2027-and-beyond",
+      "description": "Join the International Services and Engagement Office (ISEO) for an important update on Curricular Practical Training (CPT) following recent developments affecting CPT authorization practices. During this webinar, ISEO will review the impact of the November 17, 2026 federal court decision, explain UC San Diego's plans to resume previous CPT authorization procedures beginning December 14, and discuss what students and campus partners should know moving forward.",
       "quarter": "FA26"
     },
     {
