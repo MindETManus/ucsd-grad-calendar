@@ -1,20 +1,7 @@
 {
-  "generated": "2026-12-10T13:57:26.387485+00:00",
-  "count": 93,
+  "generated": "2026-12-11T09:02:05.120149+00:00",
+  "count": 92,
   "events": [
-    {
-      "uid": "localist-53984343013240-54251302143793@ucsd-grad-calendar",
-      "summary": "The Big Questions: Scripture Reading & Dialogue Group",
-      "start": "2026-12-10T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "source": "ISEO (iEvents)",
-      "color": "#c2185b",
-      "location": "Starbucks @ Price Center",
-      "url": "https://calendar.ucsd.edu/event/the-big-questions-scripture-reading-dialogue-group",
-      "description": "The Bible has shaped global history, art, ethics, and literature more than any other text, yet most people have never read it for themselves. This is an opportunity to read it for yourself over coffee or tea. No preaching, no assumptions, and no prior background required, just open dialogue.\n\nFAQ's \n\nQ: What is Scripture Reading?\n\nA: Time to read through the bible\n\nQ: Who is invited?\n\nA: All UCSD students (undergrads & grads) are welcome to join, no prior background required. Sign up here so we know how much coffee & tea to get and if you need a bible.\n\nQ: When & How long is Scripture…",
-      "quarter": "FA26"
-    },
     {
       "uid": "localist-53984343013240-54251302144818@ucsd-grad-calendar",
       "summary": "The Big Questions: Scripture Reading & Dialogue Group",
@@ -251,7 +238,7 @@
     },
     {
       "uid": "localist-54719446466942-54719446467967@ucsd-grad-calendar",
-      "summary": "Global Forum: Dragon Ball - Piccolo is (not) Black; What’s a Mexican Flag Mean?",
+      "summary": "The I-House Global Forum and Japanese Studies Presents: Dragon Ball - Piccolo is (not) Black; What’s a Mexican Flag Mean?",
       "start": "2027-01-13T17:00:00-08:00",
       "end": "2027-01-13T19:00:00-08:00",
       "all_day": false,
