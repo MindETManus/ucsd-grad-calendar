@@ -1,46 +1,7 @@
 {
-  "generated": "2026-12-12T21:52:50.103366+00:00",
-  "count": 90,
+  "generated": "2026-12-13T12:45:42.004594+00:00",
+  "count": 87,
   "events": [
-    {
-      "uid": "blink-5a49d4dcfa537e9e@ucsd-grad-calendar",
-      "summary": "Deadline for students not attending (who are receiving financial aid, full-fee waivers o…",
-      "start": "2026-12-11T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "source": "Enrollment (Booking)",
-      "color": "#455a64",
-      "location": "",
-      "url": "https://blink.ucsd.edu/instructors/courses/enrollment/calendars/2026.html",
-      "description": "Deadline for students not attending (who are receiving financial aid, full-fee waivers or graduate fellowships/scholarships) to notify university that they will not attend. See the schedule of refunds for more information.\nTerm: Winter 2027",
-      "quarter": "FA26"
-    },
-    {
-      "uid": "blink-476897e97c90a4b1@ucsd-grad-calendar",
-      "summary": "Deadline for graduate programs to submit final degree forms to the Division of Graduate…",
-      "start": "2026-12-11T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "source": "Enrollment (Booking)",
-      "color": "#455a64",
-      "location": "",
-      "url": "https://blink.ucsd.edu/instructors/courses/enrollment/calendars/2026.html",
-      "description": "Deadline for graduate programs to submit final degree forms to the Division of Graduate Education & Postdoctoral Affairs (GEPA)\nTerm: Fall 2026",
-      "quarter": "FA26"
-    },
-    {
-      "uid": "gcal-234b3564dfdedeb9@ucsd-grad-calendar",
-      "summary": "Final Exams End",
-      "start": "2026-12-12T00:00:00-08:00",
-      "end": "2026-12-13",
-      "all_day": true,
-      "source": "Bioengineering",
-      "color": "#1b3a6b",
-      "location": "",
-      "url": "",
-      "description": "",
-      "quarter": "FA26"
-    },
     {
       "uid": "blink-fc97b91314788e77@ucsd-grad-calendar",
       "summary": "Finals week",
