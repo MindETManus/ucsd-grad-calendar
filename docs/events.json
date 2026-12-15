@@ -1,46 +1,7 @@
 {
-  "generated": "2026-12-14T07:32:56.090963+00:00",
-  "count": 87,
+  "generated": "2026-12-15T09:52:03.654889+00:00",
+  "count": 84,
   "events": [
-    {
-      "uid": "blink-fc97b91314788e77@ucsd-grad-calendar",
-      "summary": "Finals week",
-      "start": "2026-12-12T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "source": "Enrollment (Booking)",
-      "color": "#455a64",
-      "location": "",
-      "url": "https://blink.ucsd.edu/instructors/courses/enrollment/calendars/2026.html",
-      "description": "Finals week\nTerm: Fall 2026",
-      "quarter": "FA26"
-    },
-    {
-      "uid": "blink-792f0deb1e7993bd@ucsd-grad-calendar",
-      "summary": "Deadline to file for \"Removal of Grade Incomplete\" from previous quarter",
-      "start": "2026-12-12T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "source": "Enrollment (Booking)",
-      "color": "#455a64",
-      "location": "",
-      "url": "https://blink.ucsd.edu/instructors/courses/enrollment/calendars/2026.html",
-      "description": "Deadline to file for \"Removal of Grade Incomplete\" from previous quarter\nTerm: Fall 2026",
-      "quarter": "FA26"
-    },
-    {
-      "uid": "blink-22698ae674ea8c61@ucsd-grad-calendar",
-      "summary": "Quarter ends Undergraduate and graduate diplomas for this term will be issued with this…",
-      "start": "2026-12-12T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "source": "Enrollment (Booking)",
-      "color": "#455a64",
-      "location": "",
-      "url": "https://blink.ucsd.edu/instructors/courses/enrollment/calendars/2026.html",
-      "description": "Quarter ends Undergraduate and graduate diplomas for this term will be issued with this date\nTerm: Fall 2026",
-      "quarter": "FA26"
-    },
     {
       "uid": "blink-a3efa77409f11270@ucsd-grad-calendar",
       "summary": "Deadline for mandatory health insurance waiver - all students",
