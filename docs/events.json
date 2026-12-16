@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T09:52:03.654889+00:00",
-  "count": 84,
+  "generated": "2026-12-16T05:46:06.459992+00:00",
+  "count": 86,
   "events": [
     {
       "uid": "blink-a3efa77409f11270@ucsd-grad-calendar",
@@ -263,6 +263,19 @@
       "quarter": "WI27"
     },
     {
+      "uid": "localist-54790064848607-54790064849632@ucsd-grad-calendar",
+      "summary": "Federal Tax Workshop for International Students and Scholars",
+      "start": "2027-02-02T13:00:00-08:00",
+      "end": null,
+      "all_day": false,
+      "source": "ISEO (iEvents)",
+      "color": "#c2185b",
+      "location": "",
+      "url": "https://calendar.ucsd.edu/event/federal-tax-workshop-for-international-students-and-scholars",
+      "description": "Professor Douglas Kelley, Accounting Lecturer at San Diego State University and Coordinator for the San Diego State University VITA program, and Steve Gill, San Diego State University, Fowler College of Business faculty member, will present on federal tax filing requirements for Nonresident Aliens for Tax Purposes and using Glacier Tax Prep software in preparing nonresident alien tax returns.",
+      "quarter": "WI27"
+    },
+    {
       "uid": "localist-54694178486128-54694178491250@ucsd-grad-calendar",
       "summary": "Global Coffee Hour",
       "start": "2027-02-10T08:00:00-08:00",
@@ -364,6 +377,19 @@
       "location": "",
       "url": "",
       "description": "<p dir=\"ltr\">Dear Bioengineering Faculty and Faculty Affiliates,</p><p dir=\"ltr\">Though it may seem far away, we have already begun planning for the <b>Bioengineering 2027 PhD Recruitment Weekend</b>! We are excited to announce that this year’s Bioengineering Program Visit Day will take place on <b>Friday, February 19th, 2027</b>. This important event welcomes prospective graduate students to our department and showcases the vibrant research and community that make our program exceptional.</p><p dir=\"ltr\">We hope you will participate in one or more of the day’s events. Opportunities for…",
+      "quarter": "WI27"
+    },
+    {
+      "uid": "localist-54790094403971-54790094403972@ucsd-grad-calendar",
+      "summary": "CA State Tax Workshop for International Students and Scholars",
+      "start": "2027-03-02T12:00:00-08:00",
+      "end": null,
+      "all_day": false,
+      "source": "ISEO (iEvents)",
+      "color": "#c2185b",
+      "location": "",
+      "url": "https://calendar.ucsd.edu/event/ca-state-tax-workshop-for-international-students-and-scholars",
+      "description": "Representatives from the California Franchise Tax Board (FTB) provide an overview of state taxes as a foreign scholar or student.\n\nImportant: You will need to have completed your federal tax return in order to begin your state tax return.",
       "quarter": "WI27"
     },
     {
