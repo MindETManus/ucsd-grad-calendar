@@ -1,33 +1,7 @@
 {
-  "generated": "2026-12-16T05:46:06.459992+00:00",
-  "count": 86,
+  "generated": "2026-12-16T16:55:44.225314+00:00",
+  "count": 84,
   "events": [
-    {
-      "uid": "blink-a3efa77409f11270@ucsd-grad-calendar",
-      "summary": "Deadline for mandatory health insurance waiver - all students",
-      "start": "2026-12-14T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "source": "Enrollment (Booking)",
-      "color": "#455a64",
-      "location": "",
-      "url": "https://blink.ucsd.edu/instructors/courses/enrollment/calendars/2026.html",
-      "description": "Deadline for mandatory health insurance waiver - all students\nTerm: Winter 2027",
-      "quarter": "FA26"
-    },
-    {
-      "uid": "blink-8eaee76e13fd4006@ucsd-grad-calendar",
-      "summary": "Deadline to file for a Request to receive a grade of \"Incomplete\"",
-      "start": "2026-12-14T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "source": "Enrollment (Booking)",
-      "color": "#455a64",
-      "location": "",
-      "url": "https://blink.ucsd.edu/instructors/courses/enrollment/calendars/2026.html",
-      "description": "Deadline to file for a Request to receive a grade of \"Incomplete\"\nTerm: Fall 2026",
-      "quarter": "FA26"
-    },
     {
       "uid": "blink-4321e67c2bc9c4b9@ucsd-grad-calendar",
       "summary": "Late health insurance fee waiver deadline (no waivers will be accepted beyond this date)",
