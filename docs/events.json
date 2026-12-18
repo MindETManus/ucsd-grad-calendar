@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T12:20:22.180933+00:00",
-  "count": 84,
+  "generated": "2026-12-18T21:46:00.413343+00:00",
+  "count": 85,
   "events": [
     {
       "uid": "blink-4321e67c2bc9c4b9@ucsd-grad-calendar",
@@ -689,6 +689,19 @@
       "location": "",
       "url": "https://blink.ucsd.edu/instructors/courses/enrollment/calendars/2026.html",
       "description": "Deadline for Graduate students to file for leave of absence, in absentia or to apply for half-time study for current quarter\nTerm: Spring 2027",
+      "quarter": "SP27"
+    },
+    {
+      "uid": "localist-54816354795870-54816354795871@ucsd-grad-calendar",
+      "summary": "Spring 2027 Career Fair",
+      "start": "2027-04-14T12:00:00-07:00",
+      "end": "2027-04-14T16:00:00-07:00",
+      "all_day": false,
+      "source": "Career Center",
+      "color": "#2e7d32",
+      "location": "Price Center",
+      "url": "https://calendar.ucsd.edu/event/spring-2027-career-fair",
+      "description": "Connect with employers hiring for internships, part-time roles, and full-time opportunities at the Spring 2027 Career Fair! This signature UC San Diego event brings together a diverse mix of industry partners, nonprofits, and government agencies ready to meet Tritons from all majors and backgrounds. Whether you’re exploring career paths, building your professional network, or pursuing your next great opportunity, this fair is your gateway to meaningful connections and career momentum. Don’t forget to bring your resume!  \n\nEmployers interested in attending the Fair - Register HERE \n\nStudent…",
       "quarter": "SP27"
     },
     {
