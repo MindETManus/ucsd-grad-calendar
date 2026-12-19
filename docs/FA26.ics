@@ -9,7 +9,7 @@ SUMMARY:Late health insurance fee waiver deadline (no waivers will be acce
  pted beyond this date)
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-DTSTAMP:20261219T114456Z
+DTSTAMP:20261219T164835Z
 UID:blink-4321e67c2bc9c4b9@ucsd-grad-calendar
 CATEGORIES:Enrollment (Booking)
 DESCRIPTION:Late health insurance fee waiver deadline (no waivers will be 
@@ -23,7 +23,7 @@ BEGIN:VEVENT
 SUMMARY:Winter Break
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261219T114456Z
+DTSTAMP:20261219T164835Z
 UID:gcal-047bc192a61ad9d0@ucsd-grad-calendar
 CATEGORIES:Bioengineering
 DESCRIPTION:Source: Bioengineering
@@ -32,7 +32,7 @@ BEGIN:VEVENT
 SUMMARY:New Year's Holiday
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261219T114456Z
+DTSTAMP:20261219T164835Z
 UID:gcal-90c51b5987208bea@ucsd-grad-calendar
 CATEGORIES:Bioengineering
 DESCRIPTION:Source: Bioengineering
