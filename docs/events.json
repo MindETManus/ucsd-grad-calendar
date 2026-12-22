@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T14:43:41.025909+00:00",
-  "count": 85,
+  "generated": "2026-12-22T00:16:40.196709+00:00",
+  "count": 86,
   "events": [
     {
       "uid": "blink-4321e67c2bc9c4b9@ucsd-grad-calendar",
@@ -78,6 +78,19 @@
       "location": "",
       "url": "https://blink.ucsd.edu/instructors/courses/enrollment/calendars/2026.html",
       "description": "First day of classes\nTerm: Winter 2027",
+      "quarter": "WI27"
+    },
+    {
+      "uid": "localist-54843208993275-54843208993276@ucsd-grad-calendar",
+      "summary": "Domestic Violence Resource Fair",
+      "start": "2027-01-04T10:00:00-08:00",
+      "end": "2027-01-04T14:00:00-08:00",
+      "all_day": false,
+      "source": "GPSA",
+      "color": "#6a1b9a",
+      "location": "Price Center",
+      "url": "https://calendar.ucsd.edu/event/GPSAxBrightSky",
+      "description": "Join GPSA for the Domestic Violence Awareness Resource Fair on Monday, January 4, 2027, 10 AM to 2 PM at Price Center Ballroom AB. Meet local San Diego advocates and organizations, enjoy free snacks and food, and enter our free opportunity drawing to win $50 Triton Cash cards (no purchase necessary). Open to all UCSD students, employees, and faculty. Sponsored by Bright Sky through LEAD California.\n\nYou matter. You are not alone. \n\nQuestions? Email gpsahealth@ucsd.edu. \n\nNeed support now? National Domestic Violence Hotline: 1-800-799-7233\n\nFor more information, check out our website:…",
       "quarter": "WI27"
     },
     {
