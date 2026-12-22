@@ -1,20 +1,7 @@
 {
-  "generated": "2026-12-22T00:16:40.196709+00:00",
-  "count": 86,
+  "generated": "2026-12-22T13:45:26.025084+00:00",
+  "count": 85,
   "events": [
-    {
-      "uid": "blink-4321e67c2bc9c4b9@ucsd-grad-calendar",
-      "summary": "Late health insurance fee waiver deadline (no waivers will be accepted beyond this date)",
-      "start": "2026-12-20T00:00:00-08:00",
-      "end": null,
-      "all_day": true,
-      "source": "Enrollment (Booking)",
-      "color": "#455a64",
-      "location": "",
-      "url": "https://blink.ucsd.edu/instructors/courses/enrollment/calendars/2026.html",
-      "description": "Late health insurance fee waiver deadline (no waivers will be accepted beyond this date)\nTerm: Winter 2027",
-      "quarter": "FA26"
-    },
     {
       "uid": "gcal-047bc192a61ad9d0@ucsd-grad-calendar",
       "summary": "Winter Break",
