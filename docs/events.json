@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T13:45:26.025084+00:00",
-  "count": 85,
+  "generated": "2026-12-22T22:52:49.858809+00:00",
+  "count": 88,
   "events": [
     {
       "uid": "gcal-047bc192a61ad9d0@ucsd-grad-calendar",
@@ -224,6 +224,19 @@
       "quarter": "WI27"
     },
     {
+      "uid": "localist-54852413966969-54852413966970@ucsd-grad-calendar",
+      "summary": "Craft Event",
+      "start": "2027-01-23T10:30:00-08:00",
+      "end": "2027-01-23T12:00:00-08:00",
+      "all_day": false,
+      "source": "ISEO (iEvents)",
+      "color": "#c2185b",
+      "location": "Craft Center",
+      "url": "https://calendar.ucsd.edu/event/craft-event-6044",
+      "description": "iCOMMUNITY: Spend some time with ISEO and other members of the international community to enjoy creative socializing! We will provide supplies for a craft each month in collaboration with the Craft Center. Families are also welcome to join in the fun.",
+      "quarter": "WI27"
+    },
+    {
       "uid": "blink-81a72fea61d03c55@ucsd-grad-calendar",
       "summary": "Deadline for all students to drop (individual courses) or withdraw (from all courses) wi…",
       "start": "2027-01-29T00:00:00-08:00",
@@ -354,6 +367,19 @@
       "quarter": "WI27"
     },
     {
+      "uid": "localist-54852454483997-54852454485022@ucsd-grad-calendar",
+      "summary": "Craft Event",
+      "start": "2027-02-20T10:30:00-08:00",
+      "end": "2027-02-20T12:00:00-08:00",
+      "all_day": false,
+      "source": "ISEO (iEvents)",
+      "color": "#c2185b",
+      "location": "Craft Center",
+      "url": "https://calendar.ucsd.edu/event/craft-event-7819",
+      "description": "iCOMMUNITY: Spend some time with ISEO and other members of the international community to enjoy creative socializing! We will provide supplies for a craft each month in collaboration with the Craft Center. Families are also welcome to join in the fun.",
+      "quarter": "WI27"
+    },
+    {
       "uid": "localist-54790094403971-54790094403972@ucsd-grad-calendar",
       "summary": "CA State Tax Workshop for International Students and Scholars",
       "start": "2027-03-02T12:00:00-08:00",
@@ -390,6 +416,19 @@
       "location": "",
       "url": "https://blink.ucsd.edu/instructors/courses/enrollment/calendars/2026.html",
       "description": "Deadline for Graduate students to drop (individual courses) or withdraw (from all courses) with \"W\" grade on Transcript\nTerm: Winter 2027",
+      "quarter": "WI27"
+    },
+    {
+      "uid": "localist-54852480517607-54852480518632@ucsd-grad-calendar",
+      "summary": "Craft Event",
+      "start": "2027-03-06T10:30:00-08:00",
+      "end": "2027-03-06T12:00:00-08:00",
+      "all_day": false,
+      "source": "ISEO (iEvents)",
+      "color": "#c2185b",
+      "location": "Craft Center",
+      "url": "https://calendar.ucsd.edu/event/craft-event-278",
+      "description": "iCOMMUNITY: Spend some time with ISEO and other members of the international community to enjoy creative socializing! We will provide supplies for a craft each month in collaboration with the Craft Center. Families are also welcome to join in the fun.",
       "quarter": "WI27"
     },
     {
