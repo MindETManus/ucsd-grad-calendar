@@ -1,20 +1,7 @@
 {
-  "generated": "2026-12-25T05:24:55.129398+00:00",
-  "count": 90,
+  "generated": "2026-12-25T13:24:47.850192+00:00",
+  "count": 89,
   "events": [
-    {
-      "uid": "gcal-047bc192a61ad9d0@ucsd-grad-calendar",
-      "summary": "Winter Break",
-      "start": "2026-12-24T00:00:00-08:00",
-      "end": "2026-12-26",
-      "all_day": true,
-      "source": "Bioengineering",
-      "color": "#1b3a6b",
-      "location": "",
-      "url": "",
-      "description": "",
-      "quarter": "FA26"
-    },
     {
       "uid": "gcal-90c51b5987208bea@ucsd-grad-calendar",
       "summary": "New Year's Holiday",
